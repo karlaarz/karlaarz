@@ -12,8 +12,9 @@ Bioinformatician in Milan, working on non-coding RNA transcriptomics and reprodu
 - [`lncrna`](https://github.com/nfdata-omics/lncrna): lncRNA discovery and quantification pipeline
 - [`22g_siRNAs`](https://github.com/nfdata-omics/22g_siRNAs): 22G-RNA quantification from small RNA-seq
 - [`nanotranseq`](https://github.com/nfdata-omics/nanotranseq): cDNA and direct RNA long-read analysis
+- [`smrnaseq`](https://github.com/nfdata-omics/smrnaseq): miRNAs quantification from small RNA-seq
 - [`IRDs`](https://github.com/karlaarz/IRD): define the transcript composition of inherited retinal dystrophy genes in the human retina
-  ([Definition of the transcriptional units of inherited retinal disease genes by meta-analysis of human retinal transcriptome data](https://link.springer.com/article/10.1186/s12864-023-09300-w))
+  ([Link to the paper](https://link.springer.com/article/10.1186/s12864-023-09300-w))
 
 ### Also
 - 🌍 Spanish · Italian · English
